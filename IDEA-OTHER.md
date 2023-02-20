@@ -6,8 +6,6 @@
 
 [3] MAKE L4 MORE ATTACK
 
-[4] Add pyflooder (100k)
-
 [5] OTP MODE
 
 ***
