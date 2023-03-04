@@ -18,4 +18,4 @@ IDK.OTHER#1983 | Niksazizu#8502
 
 ## DB USER
 
-https://testermegasus.000webhostapp.com/mysql_db_user.txt
+https://idkwebaaaa.24etaathng.repl.co/mysql_db_user.txt
